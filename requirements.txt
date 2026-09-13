@@ -1,0 +1,9 @@
+# Основные пакеты курса "Python for Data Analysis".
+# Установить всё:   pip install -r requirements.txt
+# Точные версии всех зависимостей (для точного воспроизведения) — в requirements-lock.txt
+
+numpy==2.5.2
+pandas==3.0.5
+matplotlib==3.11.1
+jupyterlab==4.6.3
+ipykernel==7.3.0
