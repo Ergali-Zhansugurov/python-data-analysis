@@ -22,3 +22,7 @@ for i in range(array_2d.shape[0]):
 
 print("Filled array:" + "\n" + str(array_2d))
 
+print("First row:", array_2d[0])
+print("First column:", array_2d[:, 0])
+print("Top-left 2x2 block:" + "\n" + str(array_2d[:2, :2]))
+
